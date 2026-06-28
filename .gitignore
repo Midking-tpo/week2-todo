@@ -1,0 +1,5 @@
+venv/
+__puchcache__/
+*.pyc
+.env
+*.db
